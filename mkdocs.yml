@@ -44,6 +44,9 @@ plugins:
       separator: '[\s\-,]+'
   # Tags from each recipe's front matter -> overview page "Kategorien"
   - tags
+  # Download Google Fonts at build time and serve them from the site itself,
+  # so visitors' browsers never contact Google
+  - privacy
 
 markdown_extensions:
   - attr_list
