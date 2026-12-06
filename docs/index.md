@@ -36,7 +36,7 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 - [Grießnockerlsuppe](rezepte/suppen/griessnockerlsuppe.md) *(folgt)*
 - [Karotten-Ingwer-Suppe](rezepte/suppen/karotten-ingwer-suppe.md) *(folgt)*
 - [Leberknödelsuppe](rezepte/suppen/leberknoedelsuppe.md) *(folgt)*
-- [Rindssuppe](rezepte/suppen/rindssuppe.md) *(folgt)*
+- [Rindssuppe](rezepte/suppen/rindssuppe.md) – mit Frittaten, vom Tafelspitz
 
 ## Salate
 
@@ -77,7 +77,7 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 - [Schlipfkrapfen](rezepte/hauptgerichte/schlipfkrapfen.md) *(folgt)*
 - [Spaghettikürbis al Tyrolese](rezepte/hauptgerichte/spaghettikuerbis-al-tyrolese.md) *(folgt)*
 - [Szegediner Krautfleisch](rezepte/hauptgerichte/szegediner-krautfleisch.md) *(folgt)*
-- [Tafelspitz (Kochfleisch)](rezepte/hauptgerichte/tafelspitz.md) *(folgt)*
+- [Tafelspitz (Kochfleisch)](rezepte/hauptgerichte/tafelspitz.md) – mit Rindsuppe, Frittaten, Semmelkren, Apfelkren und Erdäpfeln
 - [Tiroler Knödel](rezepte/hauptgerichte/tiroler-knoedel.md) *(folgt)*
 - [Toast Hawaii](rezepte/hauptgerichte/toast-hawaii.md) *(folgt)*
 - [Türkische Eier (Çılbır)](rezepte/hauptgerichte/tuerkische-eier-cilbir.md) *(folgt)*
