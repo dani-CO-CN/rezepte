@@ -1,4 +1,6 @@
-# Rezepte
+# Daniels Rezepte
+
+**👉 [Zur Rezeptseite: dani-co-cn.github.io/rezepte](https://dani-co-cn.github.io/rezepte/)**
 
 Recipe site built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 Full-text search runs entirely in the browser.
