@@ -88,9 +88,6 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 
 - [Eingebrannte Erdäpfel](rezepte/beilagen/eingebrannte-erdaepfel.md) *(folgt)*
 - [Erdäpfelpuffer](rezepte/beilagen/erdaepfelpuffer.md) *(folgt)*
-- [Focaccia](rezepte/beilagen/focaccia.md) – mit Roggensauerteig, Oliven und Rosmarin vom Blech
-- [Olivenbrot](rezepte/beilagen/olivenbrot.md) – Weizenbrot mit Roggensauerteig und Oliven
-- [Sauerteigbrot](rezepte/beilagen/sauerteigbrot.md) – aus dem Gusseisentopf, mit Roggen, Weizen oder Dinkel
 
 ## Desserts
 
@@ -116,4 +113,7 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 
 ## Grundrezepte
 
+- [Focaccia](rezepte/grundrezepte/focaccia.md) – mit Roggensauerteig, Oliven und Rosmarin vom Blech
+- [Olivenbrot](rezepte/grundrezepte/olivenbrot.md) – Weizenbrot mit Roggensauerteig und Oliven
 - [Salzzitronen](rezepte/grundrezepte/salzzitronen.md) – eingelegte Zitronen aus Nordafrika
+- [Sauerteigbrot](rezepte/grundrezepte/sauerteigbrot.md) – aus dem Gusseisentopf, mit Roggen, Weizen oder Dinkel

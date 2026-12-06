@@ -80,9 +80,9 @@ on the table:
 | `suppen/` | Suppen | all soups, including clear broths (Rindssuppe) and hearty soups |
 | `salate/` | Salate | salads, including side salads |
 | `hauptgerichte/` | Hauptgerichte | main dishes |
-| `beilagen/` | Beilagen | sides that are not salads (bread, grains, vegetables) |
+| `beilagen/` | Beilagen | sides that are not salads (grains, vegetables) |
 | `desserts/` | Desserts | sweets, cakes, baking |
-| `grundrezepte/` | Grundrezepte | basics used by other recipes: sauces, pickles, doughs, spice mixes, Salzzitronen |
+| `grundrezepte/` | Grundrezepte | basics used by other recipes: sauces, pickles, doughs, bread, spice mixes, Salzzitronen |
 | `getraenke/` | Getränke | drinks |
 
 Create a folder only when its first recipe arrives. The menu section is generated
