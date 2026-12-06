@@ -7,9 +7,20 @@ hide:
 
 Unsere Lieblingsrezepte – erprobt, aufgeschrieben und zum Nachkochen.
 
-Gesucht wird oben über die **Suche** (Taste ++s++): nach Gerichten, Zutaten
-oder einfach nach dem, was gerade im Kühlschrank liegt. Alle Rezepte nach
-Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
+## Was hab ich zu Hause?
+
+Zutaten eingeben, die da sind – die Rezepte mit den meisten Treffern stehen oben,
+und bei jedem steht, was noch fehlt.
+
+<form action="./" method="get" style="display:flex;gap:.5rem;flex-wrap:wrap">
+  <input name="q" type="search" required aria-label="Zutaten"
+         placeholder="z. B. Erdäpfel, Speck, Eier"
+         style="flex:1;min-width:14rem;padding:.6em .8em;font:inherit;border:1px solid var(--md-default-fg-color--lighter);border-radius:.2rem;background:var(--md-default-bg-color);color:var(--md-default-fg-color)">
+  <button type="submit" class="md-button md-button--primary">Rezepte finden</button>
+</form>
+
+Nach Gerichten suchen geht jederzeit oben über die **Suche** (Taste ++s++).
+Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 
 ## Vorspeisen
 

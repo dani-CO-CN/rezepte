@@ -12,15 +12,13 @@ theme:
   icon:
     logo: material/chef-hat
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
+    - scheme: default
       primary: deep orange
       accent: amber
       toggle:
         icon: material/weather-night
         name: Dunkles Design
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
+    - scheme: slate
       primary: deep orange
       accent: amber
       toggle:
@@ -42,6 +40,8 @@ plugins:
       lang:
         - de
         - en
+      # also split on commas, so "Erdäpfel, Speck, Eier" works
+      separator: '[\s\-,]+'
   # Tags from each recipe's front matter -> overview page "Kategorien"
   - tags
 
