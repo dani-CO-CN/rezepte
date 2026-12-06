@@ -1,0 +1,53 @@
+site_name: Rezepte
+site_description: Unsere Lieblingsrezepte
+# Set this to where the site will live, e.g.
+#   GitHub: https://<user>.github.io/<repo>/
+#   GitLab: https://<user>.gitlab.io/<repo>/
+# site_url: https://dani-co-cn.github.io/rezepte/
+
+theme:
+  name: material
+  language: de
+  favicon: images/favicon.ico
+  icon:
+    logo: material/chef-hat
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Dunkles Design
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Helles Design
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - search.share
+    - toc.follow
+
+plugins:
+  # Client-side full-text search (runs entirely in the browser)
+  - search:
+      lang:
+        - de
+        - en
+  # Tags from each recipe's front matter -> overview page "Kategorien"
+  - tags
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - toc:
+      permalink: true
