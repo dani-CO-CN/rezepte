@@ -1,0 +1,43 @@
+---
+tags:
+  - Vegan
+  - Sauerteig
+  - Gut vorzubereiten
+---
+
+# Sauerteigbrot
+
+## aus dem Gusseisentopf, mit Roggen, Weizen oder Dinkel
+
+Ein großes Sauerteigbrot, das sich gut einplanen lässt: Das Anstellgut kommt am Vortag dazu, der Teig reift über Nacht im Kühlschrank und kann dort bis zu 36 Stunden bleiben. Das Mehl lässt sich nach Belieben aus Roggen, Weizen und Dinkel mischen, und ein Teil davon kann durch Altbrot ersetzt werden.
+
+**Für 1 großen Laib**
+
+*Für das Anstellgut*
+- 25 g Wasser, ca. 40 °C warm
+- 7 g Sauerteig
+- 40 g Roggenmehl
+
+*Für den Hauptteig*
+- 825 g Wasser, ca. 50 °C warm
+- das gesamte Anstellgut
+- 1020 g Mehl (Roggen, Weizen und Dinkel nach Belieben gemischt; ein Teil kann durch Altbrot ersetzt werden)
+- 30 g Salz (im Originalrezept 45 g)
+
+Außerdem: Küchenmaschine mit Knethaken, Gusseisentopf
+
+**Zubereitung**
+
+1. Für das Anstellgut Wasser, Sauerteig und Roggenmehl verrühren und ca. 12 Stunden stehen lassen, bis sich das Volumen verdoppelt hat.
+2. Für den Hauptteig Wasser, das gesamte Anstellgut und Mehl mit dem Knethaken gut kneten.
+3. Gegen Ende, wenn alles gut vermischt ist, das Salz zugeben und einkneten.
+4. Den Teig entweder kurz anspringen lassen (dann ist die Teigruhe kürzer) oder gleich in den Kühlschrank stellen. Nach 12 Stunden kann er gebacken werden, er kann aber bis zu 36 Stunden im Kühlschrank bleiben.
+5. Den Teig 1 Stunde vor dem Backen aus dem Kühlschrank nehmen.
+6. 30 Minuten vor dem Backen das Backrohr mit dem Gusseisentopf darin auf 230 °C Ober-/Unterhitze vorheizen.
+7. Den Teig falten und in den heißen Topf geben. Vorsicht, der Topf ist sehr heiß.
+8. Ca. 1½ Stunden backen.
+9. Das Brot aus dem Topf nehmen und auskühlen lassen.
+
+### Zweimal gebacken, für eine bessere Kruste
+
+Das Brot beim ersten Mal nur ca. 1 Stunde backen. Nach dem Herausnehmen auskühlen lassen und dann ein zweites Mal backen – das ergibt eine bessere Kruste.
