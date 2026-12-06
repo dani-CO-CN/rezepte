@@ -3,7 +3,7 @@ site_description: Unsere Lieblingsrezepte
 # Set this to where the site will live, e.g.
 #   GitHub: https://<user>.github.io/<repo>/
 #   GitLab: https://<user>.gitlab.io/<repo>/
-# site_url: https://dani-co-cn.github.io/rezepte/
+site_url: https://dani-co-cn.github.io/rezepte/
 
 theme:
   name: material
