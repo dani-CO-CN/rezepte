@@ -20,6 +20,11 @@ Before writing, look at the existing recipes (`docs/rezepte/**/*.md`) so that
 wording, units and tags match what is already there. If the recipe already
 exists, update that file instead of creating a second one.
 
+Many recipes exist as placeholders: a title and a `!!! info "Rezept folgt"` box,
+no tags. Find them with `grep -rl 'Rezept folgt' docs/rezepte`. When filling one,
+keep its file name and folder (unless the folder is clearly wrong), replace the
+whole content with the full recipe, and remove the info box.
+
 ## 2. Check that it makes sense
 
 Go through this list. Fix what is unambiguous, and **ask the user** about anything
@@ -71,7 +76,8 @@ on the table:
 
 | Folder | Section in menu | For |
 |---|---|---|
-| `vorspeisen/` | Vorspeisen | starters, soups served as a starter, dips |
+| `vorspeisen/` | Vorspeisen | starters, spreads, cold cuts (Sulz, Verhackerts), bruschetta |
+| `suppen/` | Suppen | all soups, including clear broths (Rindssuppe) and hearty soups |
 | `salate/` | Salate | salads, including side salads |
 | `hauptgerichte/` | Hauptgerichte | main dishes |
 | `beilagen/` | Beilagen | sides that are not salads (bread, grains, vegetables) |
@@ -148,9 +154,12 @@ Nur bei Rezepten mit Salzzitronen: wie und warum sie hier eingesetzt werden.
 
 `docs/index.md` lists every recipe under a `##` heading per category, in the
 same order as the table in step 3, as
-`- [Titel](rezepte/<kategorie>/<datei>.md) – Untertitel`. Add the new recipe
-there (and the category heading, if it is the first one); when a recipe is
-renamed, moved or deleted, update its line.
+`- [Titel](rezepte/<kategorie>/<datei>.md) – Untertitel`, sorted alphabetically
+within the category. Placeholders are listed as
+`- [Titel](rezepte/<kategorie>/<datei>.md) *(folgt)*`. Add the new recipe there
+(and the category heading, if it is the first one); when filling a placeholder,
+replace `*(folgt)*` with `– Untertitel`; when a recipe is renamed, moved or
+deleted, update its line.
 
 ## 7. Check and report
 
