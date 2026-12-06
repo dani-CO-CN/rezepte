@@ -11,7 +11,7 @@ and avoid custom code, templates, JavaScript or CSS unless there is no other way
 
 ## Layout
 
-- `docs/index.md`: start page (intro to Salzzitronen).
+- `docs/index.md`: start page "Daniels Rezepte" with a list of all recipes by category.
 - `docs/rezepte/<kategorie>/*.md`: one file per recipe, in one category folder
   (salate, hauptgerichte, …). The menu sections are generated from these folders;
   there is no `nav:` in `mkdocs.yml`, so don't add one.

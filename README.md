@@ -5,12 +5,12 @@ Full-text search runs entirely in the browser.
 
 ## Add a recipe
 
-1. Create `docs/rezepte/<name>.md`:
+1. Create `docs/rezepte/<kategorie>/<name>.md`:
 
    ```markdown
    ---
    tags:
-     - Hauptgericht
+     - Schnell
      - Vegetarisch
    ---
 
@@ -25,9 +25,9 @@ Full-text search runs entirely in the browser.
    1. ...
    ```
 
-2. Put photos in `docs/images/` and reference them as `![Foto](../images/foto.jpeg)`.
+2. Put photos in `docs/images/` and reference them as `![Foto](../../images/foto.jpeg)`.
 3. Commit and push — the site rebuilds automatically. The navigation and the
-   "Kategorien" page (built from the tags) update themselves.
+   "Schlagwörter" page (built from the tags) update themselves.
 
 ## Preview locally
 

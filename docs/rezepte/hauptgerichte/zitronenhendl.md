@@ -1,8 +1,8 @@
 ---
 tags:
-  - Hauptgericht
   - Fleisch
   - Salzzitronen
+  - Gut vorzubereiten
 ---
 
 # Zitronenhendl
@@ -31,4 +31,4 @@ Die Kombination aus Hendl, Zitrone und Knoblauch ist ein Klassiker – füllt di
 
 ## Einsatz von Salzzitronen
 
-Grob gehackt wird die eingelegte Zitrone direkt mit Butter, Thymian und Knoblauch zu einer Kräuterpaste verarbeitet, die unter die Haut des Hähnchens gestrichen wird. So durchdringt ihr salziges, konzentriertes Zitrusaroma das Fleisch schon während des Bratens von innen heraus.
+Grob gehackt wird die [eingelegte Zitrone](../grundrezepte/salzzitronen.md) direkt mit Butter, Thymian und Knoblauch zu einer Kräuterpaste verarbeitet, die unter die Haut des Hähnchens gestrichen wird. So durchdringt ihr salziges, konzentriertes Zitrusaroma das Fleisch schon während des Bratens von innen heraus.

@@ -1,4 +1,4 @@
-site_name: Rezepte
+site_name: Daniels Rezepte
 site_description: Unsere Lieblingsrezepte
 # Set this to where the site will live, e.g.
 #   GitHub: https://<user>.github.io/<repo>/
@@ -47,6 +47,7 @@ plugins:
 
 markdown_extensions:
   - attr_list
+  - pymdownx.keys
   - md_in_html
   - admonition
   - toc:

@@ -1,6 +1,5 @@
 ---
 tags:
-  - Salat
   - Vegetarisch
   - Salzzitronen
 ---
@@ -11,7 +10,7 @@ tags:
 
 Dieser Salat lässt sich auf zwei Arten zubereiten: schnell und unkompliziert, oder aufwendiger mit selbst eingelegter Melonenrinde als zusätzliche Garnitur. Die Anleitung zum Einlegen der Rinde findet ihr bei Bedarf weiter unten - sie verleith dem Salat eine zusätzliche Geschmacksnote; dank der eingelegten Zitrone und der Oliven schmeckt der Salat aber auch ohne sie gut. Wer es noch einfacher haben möchte, kann fertig mit Kräutern und Knoblauch eingelegte Oliven aus dem Handel verwenden und diese nur noch mit 50 ml Olivenöl vermischen.
 
-![Wassermelone](../images/wassermelone.jpeg)
+![Wassermelone](../../images/wassermelone.jpeg)
 
 **Für 4–6 Personen**
 
@@ -62,4 +61,4 @@ Aus der weißen Rinde der Wassermelone lässt sich eine würzig-säuerliche Einl
 
 ## Einsatz von Salzzitronen
 
-In fein geschnittenen Streifen aromatisiert die eingelegte Zitronenschale das Olivenöl für die marinierten Oliven und bringt zusammen mit Chili, Knoblauch und Kräutern eine salzig-säuerliche Tiefe in den Salat, die den süßen Melonengeschmack und den milden Feta ausbalanciert.
+In fein geschnittenen Streifen aromatisiert die [eingelegte Zitronenschale](../grundrezepte/salzzitronen.md) das Olivenöl für die marinierten Oliven und bringt zusammen mit Chili, Knoblauch und Kräutern eine salzig-säuerliche Tiefe in den Salat, die den süßen Melonengeschmack und den milden Feta ausbalanciert.

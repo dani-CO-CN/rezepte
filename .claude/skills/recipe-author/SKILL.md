@@ -144,7 +144,15 @@ Nur bei Rezepten mit Salzzitronen: wie und warum sie hier eingesetzt werden.
 - If the recipe uses another recipe from the site (e.g. Salzzitronen), link it
   with a relative path.
 
-## 6. Check and report
+## 6. Update the start page
+
+`docs/index.md` lists every recipe under a `##` heading per category, in the
+same order as the table in step 3, as
+`- [Titel](rezepte/<kategorie>/<datei>.md) – Untertitel`. Add the new recipe
+there (and the category heading, if it is the first one); when a recipe is
+renamed, moved or deleted, update its line.
+
+## 7. Check and report
 
 1. Run `.venv/bin/mkdocs build --strict` (set up the venv first if it is missing,
    see `CLAUDE.md`). It must pass with no warnings.

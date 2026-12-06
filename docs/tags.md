@@ -1,3 +1,3 @@
-# Kategorien
+# Schlagwörter
 
 <!-- material/tags -->

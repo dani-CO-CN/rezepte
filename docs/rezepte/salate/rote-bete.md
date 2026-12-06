@@ -1,9 +1,9 @@
 ---
 tags:
-  - Salat
   - Beilage
   - Vegetarisch
   - Salzzitronen
+  - Gut vorzubereiten
 ---
 
 # Rote Bete
@@ -12,7 +12,7 @@ tags:
 
 Ein Beilagensalat, der sich gut vorbereiten lässt und besonders zu fettem Fisch wie geräucherter Makrele oder gedämpftem Lachs passt – aber auch zu warm servierten Linsen. Wer den Salat schon einen Tag im Voraus zubereiten möchte, lässt Dill und den Tahin-Joghurt vorerst weg und ergänzt sie erst kurz vor dem Servieren.
 
-![Bete](../images/rueben.jpeg)
+![Bete](../../images/rueben.jpeg)
 
 **Für 4 Personen als Beilage**
 
@@ -36,4 +36,4 @@ Ein Beilagensalat, der sich gut vorbereiten lässt und besonders zu fettem Fisch
 
 ## Einsatz von Salzzitronen
 
-Die eingelegte Zitrone wird fein gehackt direkt unter den Salat gemischt und sorgt zusammen mit frischem Zitronensaft für die salzig-säuerliche Grundnote, die den erdigen Geschmack der Roten Bete auflockert.
+Die [eingelegte Zitrone](../grundrezepte/salzzitronen.md) wird fein gehackt direkt unter den Salat gemischt und sorgt zusammen mit frischem Zitronensaft für die salzig-säuerliche Grundnote, die den erdigen Geschmack der Roten Bete auflockert.
