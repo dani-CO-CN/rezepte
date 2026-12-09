@@ -76,7 +76,7 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 - [Reisfleisch](rezepte/hauptgerichte/reisfleisch.md) *(folgt)*
 - [Ripperl](rezepte/hauptgerichte/ripperl.md) *(folgt)*
 - [Schlipfkrapfen](rezepte/hauptgerichte/schlipfkrapfen.md) *(folgt)*
-- [Spaghettikürbis al Tyrolese](rezepte/hauptgerichte/spaghettikuerbis-al-tyrolese.md) *(folgt)*
+- [Spaghettikürbis al Tyrolese](rezepte/hauptgerichte/spaghettikuerbis-al-tyrolese.md) – mit Tyrolese Soße und knusprigem Salbei
 - [Szegediner Krautfleisch](rezepte/hauptgerichte/szegediner-krautfleisch.md) *(folgt)*
 - [Tafelspitz (Kochfleisch)](rezepte/hauptgerichte/tafelspitz.md) – mit Rindsuppe, Frittaten, Semmelkren, Apfelkren und Erdäpfeln
 - [Tiroler Knödel](rezepte/hauptgerichte/tiroler-knoedel.md) *(folgt)*
