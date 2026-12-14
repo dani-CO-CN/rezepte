@@ -63,8 +63,13 @@ step). Never make up quantities, times or temperatures silently.
 **Form**
 - Units: g, kg, ml, l, EL, TL, Prise, Stück. Fractions as ½ ¼ ¾. Ranges with an
   en dash (`30–60 Minuten`), temperatures as `220 °C`.
-- German, in the user's voice; Austrian words are welcome (Hendl, Paradeiser,
-  Erdäpfel, Topfen). Keep their wording, fix typos and grammar.
+- German, in the user's voice. **Always use Austrian words for ingredients and
+  dishes**, also when the source is German or English: Faschiertes (not
+  Hackfleisch), Hendl, Paradeiser, Erdäpfel, Topfen, Obers, Schlagobers,
+  Fisolen (grüne Bohnen), Karfiol, Kohlsprossen, Rahm/Sauerrahm, Marillen,
+  Kren, Staubzucker, Schwammerl, Lungenbraten, Schlögel. Translate sauce and
+  dish names accordingly (Faschiertessauce). Keep their wording, fix typos and
+  grammar.
 
 When done, tell the user in a short list what you corrected and what you added,
 so nothing changes behind their back.
