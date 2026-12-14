@@ -1,0 +1,49 @@
+---
+tags:
+  - Vegan
+  - Sauerteig
+  - Dinkel
+  - Gut vorzubereiten
+---
+
+# Dinkel-Roggen-Sauerteigbrot
+
+## helles Dinkelbrot mit Roggensauerteig, im Topf gebacken
+
+Die Mehlmenge ist dieselbe wie beim [Sauerteigbrot](sauerteigbrot.md), aber mit Dinkelmehl Type 700 und einem reifen Roggensauerteig. Dinkel nimmt weniger Wasser auf als Weizen und reift schneller, der Teig braucht daher weniger Wasser und eine kürzere Kühlschrankreife.
+
+![Dinkel-Roggen-Sauerteigbrot](../../images/dinkel-roggen-sauerteigbrot.jpeg)
+
+![Dinkel-Roggen-Sauerteigbrot](../../images/dinkel-roggen-sauerteigbrot-2.jpeg)
+
+**Für 2 Brote**
+
+*Für den Sauerteig*
+- 21 g Roggensauerteig (Anstellgut)
+- 60 g Wasser
+- 120 g Roggenmehl
+
+*Für den Teig*
+- 880 g Dinkelmehl Type 700
+- 140 g Roggenmehl
+- der gesamte Sauerteig (ca. 200 g, reif)
+- 650 g Wasser zum Start, bei Bedarf löffelweise bis max. ca. 700 g erhöhen
+- 20 g Salz (nach Gefühl bis 25 g)
+
+Außerdem: Küchenmaschine mit Knethaken, Gusseisentopf für jedes Brot
+
+Mit 650 g Wasser liegt die Gesamthydration bei ca. 63 %, mit 700 g bei ca. 67 % (Mehl und Wasser aus dem Sauerteig eingerechnet). Dinkel 700 nimmt weniger Wasser auf als Dinkel 1050 aus dem Originalrezept, daher weniger Wasser als beim Weizen.
+
+**Zubereitung**
+
+1. Für den Sauerteig Anstellgut, Wasser und Roggenmehl verrühren und ca. 12 Stunden reifen lassen, bis er blasig ist und sich etwa verdoppelt hat.
+2. Dinkelmehl, Roggenmehl, Sauerteig und 650 g Wasser in der Küchenmaschine auf niedrigster Stufe kneten. Wirkt der Teig zu fest, löffelweise Wasser zugeben, bis max. ca. 700 g.
+3. Gegen Ende das Salz zugeben und einkneten. Insgesamt 4 Minuten auf niedrigster Stufe kneten, bis der Teig gerade glatt ist. Nicht länger kneten: Dinkelteig ist knetempfindlich und wird bei zu viel Wasser oder zu langem Kneten schnell schmierig.
+4. Den Teig 1–2 Stunden bei Zimmertemperatur anspringen lassen und dabei einmal dehnen und falten.
+5. Abgedeckt im Kühlschrank bei 4 °C 12–16 Stunden reifen lassen. Dinkel reift schneller über als Weizen, daher nicht 24 Stunden, sondern nach Gefühl entscheiden: Der Teig soll aufgegangen sein und Blasen zeigen.
+6. 30 Minuten vor dem Backen das Backrohr mit den Gusseisentöpfen darin (auf dem Rost) auf 240 °C Ober-/Unterhitze vorheizen.
+7. Den Teig direkt aus dem Kühlschrank auf eine bemehlte Fläche kippen, in zwei gleich große Stücke teilen und zu zwei Broten formen.
+8. Die Brote in die heißen Töpfe geben. Vorsicht, die Töpfe sind sehr heiß.
+9. Mit geschlossenem Deckel 15 Minuten backen, damit der Dampf im Topf bleibt.
+10. Das Backrohr auf ca. 200 °C zurückschalten und die Brote insgesamt 45–55 Minuten backen, bis sie beim Klopfen auf den Boden hohl klingen.
+11. Die Brote aus den Töpfen nehmen und auskühlen lassen.

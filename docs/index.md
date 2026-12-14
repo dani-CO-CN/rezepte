@@ -114,7 +114,9 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 
 ## Grundrezepte
 
+- [Dinkel-Roggen-Sauerteigbrot](rezepte/grundrezepte/dinkel-roggen-sauerteigbrot.md) – helles Dinkelbrot mit Roggensauerteig, im Topf gebacken
 - [Focaccia](rezepte/grundrezepte/focaccia.md) – mit Roggensauerteig, Oliven und Rosmarin vom Blech
 - [Olivenbrot](rezepte/grundrezepte/olivenbrot.md) – Weizenbrot mit Roggensauerteig und Oliven
+- [Roggen-Weizen-Mischbrot mit Walnüssen](rezepte/grundrezepte/roggen-weizen-mischbrot-mit-walnuessen.md) – Sauerteigbrot aus dem Gusseisentopf mit gerösteten Walnüssen
 - [Salzzitronen](rezepte/grundrezepte/salzzitronen.md) – eingelegte Zitronen aus Nordafrika
 - [Sauerteigbrot](rezepte/grundrezepte/sauerteigbrot.md) – aus dem Gusseisentopf, mit Roggen, Weizen oder Dinkel
