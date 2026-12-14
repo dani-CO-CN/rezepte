@@ -82,6 +82,7 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 - [Tiroler Knödel](rezepte/hauptgerichte/tiroler-knoedel.md) *(folgt)*
 - [Toast Hawaii](rezepte/hauptgerichte/toast-hawaii.md) *(folgt)*
 - [Türkische Eier (Çılbır)](rezepte/hauptgerichte/tuerkische-eier-cilbir.md) *(folgt)*
+- [Za Jiang Mian 杂酱面](rezepte/hauptgerichte/za-jiang-mian.md) – Nudeln mit Faschiertessauce aus Sichuan
 - [Zhejiang Mian](rezepte/hauptgerichte/zhejiang-mian.md) *(folgt)*
 - [Zitronenhendl](rezepte/hauptgerichte/zitronenhendl.md) – einfach und gut vorzubereiten
 
