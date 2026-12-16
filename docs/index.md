@@ -65,6 +65,7 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 - [Grenadiermarsch](rezepte/hauptgerichte/grenadiermarsch.md) *(folgt)*
 - [Hirtenspieß](rezepte/hauptgerichte/hirtenspiess.md) *(folgt)*
 - [Hühnerbrust in Walnusskruste mit Krensauce](rezepte/hauptgerichte/huehnerbrust-in-walnusskruste-mit-krensauce.md) *(folgt)*
+- [Karfiol mit Tahinsauce](rezepte/hauptgerichte/karfiol-mit-tahinsauce.md) – ganz im Rohr gegart, mit Granatapfelkernen und Cashewkernen
 - [Kaspressknödel](rezepte/hauptgerichte/kaspressknoedel.md) *(folgt)*
 - [Kässpätzle](rezepte/hauptgerichte/kaesspaetzle.md) *(folgt)*
 - [Krautfleckerl](rezepte/hauptgerichte/krautfleckerl.md) *(folgt)*
