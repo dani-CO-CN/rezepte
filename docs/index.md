@@ -43,6 +43,7 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 - [Erdäpfelsalat à la Opa](rezepte/salate/erdaepfelsalat-a-la-opa.md) *(folgt)*
 - [Julias Herbstsalat](rezepte/salate/julias-herbstsalat.md) – mit Roter Bete, Süßkartoffeln, Feta und Granatapfel
 - [Krautsalat warm & kalt](rezepte/salate/krautsalat-warm-und-kalt.md) *(folgt)*
+- [Qianlong Baicai 乾隆白菜](rezepte/salate/qianlong-baicai.md) – Chinakohl mit Tahin-Honig-Dressing
 - [Rote Bete](rezepte/salate/rote-bete.md) – aus dem Ofen mit Joghurt und eingelegter Zitrone
 - [Saures Rindfleisch](rezepte/salate/saures-rindfleisch.md) *(folgt)*
 - [Wassermelone & Schafskäse](rezepte/salate/wassermelone-feta.md) – mit marinierten Oliven und eingelegter Zitrone
