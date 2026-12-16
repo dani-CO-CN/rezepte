@@ -58,13 +58,13 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 - [Ćevapčići](rezepte/hauptgerichte/cevapcici.md) *(folgt)*
 - [Eiernockerl](rezepte/hauptgerichte/eiernockerl.md) *(folgt)*
 - [Erdäpfelstrudel](rezepte/hauptgerichte/erdaepfelstrudel.md) *(folgt)*
-- [风味茄子 (Fengwei Qiezi)](rezepte/hauptgerichte/fengwei-qiezi.md) *(folgt)*
 - [Gansl mit Rotkraut & Erdäpfelknödel](rezepte/hauptgerichte/gansl-mit-rotkraut-und-erdaepfelknoedel.md) *(folgt)*
 - [Gebackener Emmentaler](rezepte/hauptgerichte/gebackener-emmentaler.md) *(folgt)*
 - [Gefüllte Paprika](rezepte/hauptgerichte/gefuellte-paprika.md) *(folgt)*
 - [Grenadiermarsch](rezepte/hauptgerichte/grenadiermarsch.md) *(folgt)*
 - [Hirtenspieß](rezepte/hauptgerichte/hirtenspiess.md) *(folgt)*
 - [Hühnerbrust in Walnusskruste mit Krensauce](rezepte/hauptgerichte/huehnerbrust-in-walnusskruste-mit-krensauce.md) *(folgt)*
+- [Jinan Fengwei Qiezi 济南风味茄子](rezepte/hauptgerichte/fengwei-qiezi.md) – Melanzani in süß-saurer Sauce
 - [Karfiol mit Tahinsauce](rezepte/hauptgerichte/karfiol-mit-tahinsauce.md) – ganz im Rohr gegart, mit Granatapfelkernen und Cashewkernen
 - [Kaspressknödel](rezepte/hauptgerichte/kaspressknoedel.md) *(folgt)*
 - [Kässpätzle](rezepte/hauptgerichte/kaesspaetzle.md) *(folgt)*

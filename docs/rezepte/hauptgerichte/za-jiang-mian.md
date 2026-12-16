@@ -1,6 +1,7 @@
 ---
 tags:
   - Fleisch
+  - Chinesisch
   - Schweinefleisch
   - Gut vorzubereiten
 ---

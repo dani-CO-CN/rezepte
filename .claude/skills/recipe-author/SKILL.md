@@ -32,6 +32,8 @@ you would otherwise have to invent (a missing quantity, a missing time, an uncle
 step). Never make up quantities, times or temperatures silently.
 
 **Ingredients ↔ method**
+- Every recipe has an ingredient list (`**Für N Personen**` followed by the
+  ingredients) before the method. Never leave it out, also for simple recipes.
 - Every ingredient in the list is used in the method, and every ingredient the
   method uses is in the list (salt, pepper, oil and water included).
 - Quantities that get split ("10 g Dill … restlichen Dill (5 g)") add up.
@@ -70,6 +72,11 @@ step). Never make up quantities, times or temperatures silently.
   Kren, Staubzucker, Schwammerl, Lungenbraten, Schlögel. Translate sauce and
   dish names accordingly (Faschiertessauce). Keep their wording, fix typos and
   grammar.
+- Chinese dishes: the title is the **Pinyin name first, then the Chinese
+  characters** (`# Za Jiang Mian 杂酱面`). Use the same title in the image alt
+  text and in the `docs/index.md` line. Take the characters from the source; if
+  the dish is named after a place, the place is written in characters too
+  (`Jinan Fengwei Qiezi 济南风味茄子`). The file name stays ASCII.
 
 When done, tell the user in a short list what you corrected and what you added,
 so nothing changes behind their back.
@@ -101,6 +108,7 @@ Tags are for everything that cuts across folders. Pick 2–5. Reuse existing tag
 creating a new one. Do not repeat the folder as a tag.
 
 - **Diet** (always exactly one): Vegan, Vegetarisch, Fisch, Fleisch.
+- **Cuisine**, for dishes from a foreign kitchen: Chinesisch, Koreanisch, …
 - **Main ingredient**, when it defines the dish: Salzzitronen, Zitrone, Linsen, …
 - **Properties**, only when true and useful: Gut vorzubereiten, Schnell (under
   30 min total), Beilage (also works as a side), Für Gäste, Sommer, Winter.
