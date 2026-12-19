@@ -44,6 +44,5 @@ Mit 650 g Wasser liegt die Gesamthydration bei ca. 63 %, mit 700 g bei ca. 67 % 
 6. 30 Minuten vor dem Backen das Backrohr mit den Gusseisentöpfen darin (auf dem Rost) auf 240 °C Ober-/Unterhitze vorheizen.
 7. Den Teig direkt aus dem Kühlschrank auf eine bemehlte Fläche kippen, in zwei gleich große Stücke teilen und zu zwei Broten formen.
 8. Die Brote in die heißen Töpfe geben. Vorsicht, die Töpfe sind sehr heiß.
-9. Mit geschlossenem Deckel 15 Minuten backen, damit der Dampf im Topf bleibt.
-10. Das Backrohr auf ca. 200 °C zurückschalten und die Brote insgesamt 45–55 Minuten backen, bis sie beim Klopfen auf den Boden hohl klingen.
-11. Die Brote aus den Töpfen nehmen und auskühlen lassen.
+9. Mit geschlossenem Deckel backen, damit der Dampf im Topf bleibt. Das Backrohr auf ca. 220 °C zurückschalten und die Brote insgesamt 50–55 Minuten backen, bis sie beim Klopfen auf den Boden hohl klingen.
+10. Die Brote aus den Töpfen nehmen und auskühlen lassen.

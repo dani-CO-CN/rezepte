@@ -47,7 +47,7 @@ Außerdem: Backblech
 8. Die Oberfläche dünn mit Olivenöl bestreichen und locker abdecken, damit sich keine Haut bildet.
 9. Ca. 30 Minuten vor dem Backen das Backrohr auf 220–230 °C Ober-/Unterhitze vorheizen.
 10. Fingertest: Mit einem geölten Finger sanft in den Teig drücken. Federt die Delle langsam und nur halb zurück, ist er bereit; springt sie sofort zurück, braucht er noch etwas; bleibt sie ganz stehen, sofort backen.
-11. Mit geölten Fingern Mulden in den Teig drücken, Oliven und Rosmarin hineindrücken, alles mit Olivenöl beträufeln und mit grobem Salz bestreuen.
+11. Mit geölten Fingern Mulden in den Teig drücken, Oliven und Rosmarin hineindrücken, alles mit Olivenöl beträufeln und mit grobem Salz bestreuen. Getrocknete Tomaten nicht auf die Focaccia legen, die verbrennen sonst.
 12. Auf der untersten Schiene 20–25 Minuten backen, bis die Focaccia goldbraun ist. Wird die Oberseite nicht genug braun, die letzten 5 Minuten auf Umluft stellen.
 
 ### Mehr Bodenhitze

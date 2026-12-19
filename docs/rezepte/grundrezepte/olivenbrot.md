@@ -41,5 +41,5 @@ Außerdem: Küchenmaschine mit Knethaken, Gusseisentopf für jedes Brot
 6. 30 Minuten vor dem Backen das Backrohr mit den Gusseisentöpfen darin (auf dem Rost) auf 230 °C Ober-/Unterhitze vorheizen.
 7. Den Teig direkt aus dem Kühlschrank auf eine bemehlte Fläche kippen, in zwei gleich große Stücke teilen und zu zwei Broten formen, ohne sie zu entgasen.
 8. Die Brote in die heißen Töpfe geben. Vorsicht, die Töpfe sind sehr heiß.
-9. Mit geschlossenem Deckel ca. 1½ Stunden backen, bis die Brote beim Klopfen auf den Boden hohl klingen. Der geschlossene Deckel hält den Dampf im Topf.
+9. Mit geschlossenem Deckel ca. 50 Minuten backen, bis die Brote beim Klopfen auf den Boden hohl klingen.
 10. Die Brote aus den Töpfen nehmen und auskühlen lassen.
