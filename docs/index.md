@@ -107,6 +107,7 @@ Alle Rezepte nach Eigenschaften sortiert gibt es unter [Schlagwörter](tags.md).
 - [Holunderblüten im Backteig](rezepte/desserts/holunderblueten-im-backteig.md) *(folgt)*
 - [Kaiserschmarrn](rezepte/desserts/kaiserschmarrn.md) *(folgt)*
 - [Krapfen](rezepte/desserts/krapfen.md) *(folgt)*
+- [Lebkuchen](rezepte/desserts/lebkuchen.md) – mit Honig, Vollkornmehl, Mandeln und Haselnüssen
 - [Marillenknödel](rezepte/desserts/marillenknoedel.md) *(folgt)*
 - [Marmorgugelhupf](rezepte/desserts/marmorgugelhupf.md) *(folgt)*
 - [Mohnnudeln](rezepte/desserts/mohnnudeln.md) *(folgt)*
