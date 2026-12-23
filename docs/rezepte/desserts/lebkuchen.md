@@ -21,8 +21,8 @@ Lebkuchen aus Roggen- und Weizenvollkornmehl, nur mit Honig gesüßt. Der Teig r
 - 300 g Honig
 - 130 g Roggenvollkornmehl
 - 250 g Weizenvollkornmehl
-- 80 g Mandeln
-- 50 g Haselnüsse
+- 80 g Mandeln, gerieben
+- 50 g Haselnüsse, gerieben
 - 2 Dotter
 - 1 Ei
 - 10 g Lebkuchengewürz (Nelkenpulver, Zimt, Kardamom und Piment/Neugewürz)
@@ -44,12 +44,4 @@ Außerdem: zwei kleine Gefäße, Nudelwalker, Backblech
 7. Den ausgerollten Teig mit Milch bestreichen.
 8. Auf dem Backblech 10 Minuten backen. Wird der Teig zusammengelegt, kürzer backen.
 
-!!! info "Noch offen"
-    - Mandeln und Haselnüsse: gerieben oder gehackt?
-    - Backzeit für zusammengelegten Teig
-    - Woran man erkennt, dass der Lebkuchen fertig ist
-    - Stückzahl
-
-    Piment ist als viertes Gewürz nach traditionellen österreichischen Rezepten ergänzt.
-
-*Nach: Mehlspeis Kultur*
+*Nach: Mehlspeis Kultur (Piment im Lebkuchengewürz ergänzt)*
