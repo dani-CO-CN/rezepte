@@ -31,11 +31,11 @@ Außerdem: großer Topf (am besten ein gut leitender Stahltopf), Schaumlöffel, 
 
 **Zubereitung**
 
-1. Die Knochen in ein Sieb legen, mit kochendem Wasser aus dem Wasserkocher übergießen und kurz kalt abspülen.
-2. Die Knochen mit dem kalten Wasser in den Topf geben und auf hoher Stufe aufkochen.
+1. Die Knochen in einen Topf geben und mit kochendem Wasser 2–3 Minuten aufkochen. Das Wasser abgießen und die Knochen kalt abspülen, damit Trübstoffe und Blut nicht in die Suppe kommen.
+2. Das Fleisch kurz kalt abspülen und mit der Fettschicht nach oben gemeinsam mit den Knochen und dem kalten Wasser in den Topf geben, in kochendem Wasser zieht es sich zu stark zusammen. Auf hoher Stufe einmal aufkochen.
 3. Inzwischen die Zwiebel ungeschält halbieren und mit der Schnittfläche nach unten in einer trockenen Pfanne ohne Öl auf hoher Stufe (ca. 7–8 von 9) rösten. Nicht wenden. Nach 5–10 Minuten ist die Schnittfläche dunkelbraun bis teilweise schwarz.
-4. Sobald das Wasser sprudelnd kocht, das Fleisch kurz kalt abspülen und mit der Fettschicht nach oben einlegen. Lorbeer, Pfefferkörner, Wacholderbeeren und Zwiebelhälften dazugeben. Noch kein Salz.
-5. Die Hitze stark reduzieren (beim gut leitenden Stahltopf Stufe 1). Die Suppe soll nur simmern und ab und zu ein Bläschen zeigen, nicht wallen. Den Deckel schräg auflegen, sodass ein Spalt offen bleibt.
+4. Sobald das Wasser sprudelnd kocht, Lorbeer, Pfefferkörner, Wacholderbeeren und Zwiebelhälften dazugeben. Noch kein Salz.
+5. Die Hitze stark reduzieren (beim gut leitenden Stahltopf Stufe 1), das Fleisch gart bei ca. 95 °C. Die Suppe soll nur simmern und ab und zu ein Bläschen zeigen, nicht wallen. Den Deckel schräg auflegen, sodass ein Spalt offen bleibt.
 6. In den ersten 15–20 Minuten den grauen Schaum mehrmals mit dem Schaumlöffel abheben. Den Löffel zwischendurch in einer Tasse heißem Wasser abspülen.
 7. Nach etwa 1 Stunde Karotte, Pastinake und Lauch in den Topf geben.
 8. Nach insgesamt ca. 2–2½ Stunden mit einer Gabel testen: Gleitet sie leicht hinein, ist das Fleisch fertig.
