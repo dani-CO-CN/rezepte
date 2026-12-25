@@ -14,10 +14,10 @@ Der Tafelspitz zieht gut zwei Stunden ganz leise in der Suppe, und dabei entsteh
 **Für 3–4 Personen**
 
 *Für Tafelspitz und Rindsuppe*
-- ca. 250 g Markknochen vom Rind
-- 800 g Tafelspitz (Fettschicht dranlassen)
-- ca. 2 l kaltes Wasser, dazu kochendes Wasser zum Überkochen der Knochen
+- ca. 250 g Rindsknochen
+- ca. 2 l Wasser
 - 1 Zwiebel, ungeschält (gelb, eine rote geht auch)
+- 800 g Tafelspitz (Fettschicht dranlassen)
 - 1–2 Lorbeerblätter
 - ca. 8 schwarze Pfefferkörner
 - optional 1–2 Wacholderbeeren
@@ -27,18 +27,18 @@ Der Tafelspitz zieht gut zwei Stunden ganz leise in der Suppe, und dabei entsteh
 - Salz
 - Schnittlauch, fein geschnitten, zum Bestreuen
 
-Außerdem: großer Topf (am besten ein gut leitender Stahltopf), Schaumlöffel, Sieb, Küchenthermometer
+Außerdem: großer Topf (am besten ein gut leitender Stahltopf), Schaumlöffel, Sieb
 
 **Zubereitung**
 
-1. Die Markknochen in einen Topf geben, mit kochendem Wasser bedecken und 2–3 Minuten aufkochen.
-2. Das Wasser abgießen und die Knochen kalt abspülen, damit Trübstoffe und Blut nicht in die Suppe kommen. Den Topf ausspülen.
-3. Das Fleisch kurz kalt abspülen und mit der Fettschicht nach oben zusammen mit den Knochen in den Topf legen. Mit dem kalten Wasser aufgießen und langsam erhitzen. Das Fleisch kommt von Anfang an ins kalte Wasser, nicht ins kochende, sonst zieht es sich zu stark zusammen.
-4. Inzwischen die Zwiebel ungeschält halbieren und mit der Schnittfläche nach unten in einer trockenen Pfanne ohne Öl auf hoher Stufe (ca. 7–8 von 9) rösten. Nicht wenden. Nach 5–10 Minuten ist die Schnittfläche dunkelbraun bis teilweise schwarz. Mit Lorbeer, Pfefferkörnern und Wacholderbeeren in den Topf geben. Noch kein Salz.
-5. Sobald die Suppe 90–95 °C hat, die Hitze stark reduzieren (beim gut leitenden Stahltopf Stufe 1) und diese Temperatur halten, sie ist ideal für das Fleisch. Die Suppe soll nur simmern und ab und zu ein Bläschen zeigen, nicht wallen. Den Deckel schräg auflegen, sodass ein Spalt offen bleibt.
-6. Beim Erhitzen und in den ersten 15–20 Minuten danach den grauen Schaum mehrmals mit dem Schaumlöffel abheben. Den Löffel zwischendurch in einer Tasse heißem Wasser abspülen.
-7. Nach etwa 1 Stunde bei 90–95 °C Karotte, Pastinake und Lauch in den Topf geben.
-8. Nach insgesamt ca. 2–2½ Stunden bei 90–95 °C mit einer Gabel testen: Gleitet sie leicht hinein, ist das Fleisch fertig.
+1. Die Knochen in einen Topf geben und mit kochendem Wasser 2–3 Minuten aufkochen. Das Wasser abgießen und die Knochen kalt abspülen, damit Trübstoffe und Blut nicht in die Suppe kommen.
+2. Das Fleisch kurz kalt abspülen und mit der Fettschicht nach oben gemeinsam mit den Knochen und dem kalten Wasser in den Topf geben, in kochendem Wasser zieht es sich zu stark zusammen. Auf hoher Stufe einmal aufkochen.
+3. Inzwischen die Zwiebel ungeschält halbieren und mit der Schnittfläche nach unten in einer trockenen Pfanne ohne Öl auf hoher Stufe (ca. 7–8 von 9) rösten. Nicht wenden. Nach 5–10 Minuten ist die Schnittfläche dunkelbraun bis teilweise schwarz.
+4. Sobald das Wasser sprudelnd kocht, Lorbeer, Pfefferkörner, Wacholderbeeren und Zwiebelhälften dazugeben. Noch kein Salz.
+5. Die Hitze stark reduzieren (beim gut leitenden Stahltopf Stufe 1), das Fleisch gart bei ca. 95 °C. Die Suppe soll nur simmern und ab und zu ein Bläschen zeigen, nicht wallen. Den Deckel schräg auflegen, sodass ein Spalt offen bleibt.
+6. In den ersten 15–20 Minuten den grauen Schaum mehrmals mit dem Schaumlöffel abheben. Den Löffel zwischendurch in einer Tasse heißem Wasser abspülen.
+7. Nach etwa 1 Stunde Karotte, Pastinake und Lauch in den Topf geben.
+8. Nach insgesamt ca. 2–2½ Stunden mit einer Gabel testen: Gleitet sie leicht hinein, ist das Fleisch fertig.
 9. Jetzt erst salzen: mit ca. 1 TL beginnen und nach Geschmack nachsalzen.
 10. Die Platte ab- oder auf die niedrigste Stufe drehen und das Fleisch bis zum Servieren in der heißen Suppe liegen lassen. Die Suppe soll nicht mehr köcheln.
 11. Zum Anrichten das Fleisch herausheben und quer zur Faser in fingerdicke Scheiben schneiden. Mit einem Schöpfer heißer Suppe übergießen, leicht salzen und mit Schnittlauch bestreuen.
